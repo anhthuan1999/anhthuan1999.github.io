@@ -96,9 +96,6 @@
               <li class="nav-item ">
                 <a class="nav-link" href="/projects/">Projects</a>
               </li>
-              <li class="nav-item ">
-                <a class="nav-link" href="/cv/">CV</a>
-              </li>
 
               <!-- Toogle theme mode -->
               <li class="toggle-container">
@@ -194,6 +191,7 @@
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
             <a href="http://arxiv.org/abs/2611.04195" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
           </div>
           
           <div class="badges">
@@ -204,6 +202,15 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>Online 3D Gaussian mapping enables fast and high-fidelity novel view synthesis, with broad applications in augmented reality, robotics, and autonomous systems. However, many current methods assume static scenes or filter out dynamics as outliers. In this paper, we study in-view scene changes where objects are manipulated in front of the camera within a single online sequence, unlike prior works that detect changes outside the camera view or between separate captures. This setting entangles transient and persistent dynamics, as objects can be distractors while moving and persistent once they settle. While recent studies start to address distractors by removing them for clean static background, in-view scene changes remain underexplored. To resolve this, we present SettleSplat, a monocular mapping system that maintains up-to-date 3D Gaussian maps under such changes. Specifically, we lift coarse per-pixel uncertainty into Gaussian dynamicity field, then prune transient ones. For persistent changes, we derive geometric contradictions weighted by parameter-free rendered depth uncertainty to separate true changes from under-optimized regions. On Bonn and Co-Fusion, SettleSplat achieves consistent 3D Gaussian maps, outperforming current baselines on both full images and change regions while maintaining comparable speed.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">tran2027settlesplat</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{SettleSplat: Monocular Gaussian Mapping under In-View Scene Changes}}</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh Thuan and Song, Xiyun and Zhou, Yubin and Yu, Heather and Kosecka, Jana and Peng, Liang}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{WACV}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2027}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -255,7 +262,10 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2603.09673" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://anhthuan1999.github.io/varsplat/" class="btn btn-sm z-depth-0" role="button">HTML</a>
+            <a href="https://github.com/anhthuan1999/varsplat" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
           </div>
           
           <div class="badges">
@@ -266,6 +276,15 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>Simultaneous Localization and Mapping (SLAM) with 3D Gaussian Splatting (3DGS) enables fast, differentiable rendering and high-fidelity reconstruction across diverse real-world scenes. However, existing 3DGS-SLAM approaches handle measurement reliability implicitly, making pose estimation and global alignment susceptible to drift in low-texture regions, transparent surfaces, or areas with complex reflectance properties. To this end, we introduce VarSplat, an uncertainty-aware 3DGS-SLAM system that explicitly learns per-splat appearance variance. By using the law of total variance with alpha compositing, we then render differentiable per-pixel uncertainty map via efficient, single-pass rasterization. This map guides tracking, submap registration, and loop detection toward focusing on reliable regions and contributes to more stable optimization. Experimental results on Replica (synthetic) and TUM-RGBD, ScanNet, and ScanNet++ (real-world) show that VarSplat improves robustness and achieves competitive or superior tracking, mapping, and novel view synthesis rendering compared to existing studies for dense RGB-D SLAM.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">tran2025varsplat</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{VarSplat: Uncertainty-aware 3D Gaussian Splatting for Robust RGB-D SLAM}}</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh Thuan and Kosecka, Jana}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{CVPR}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -314,7 +333,10 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2604.09903" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://openaccess.thecvf.com/content/CVPR2026W/3DMV/html/Tran_PointSplat_Efficient_Geometry-Driven_Pruning_and_Transformer_Refinement_for_3D_Gaussian_CVPRW_2026_paper.html" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a>
+            <a href="https://github.com/anhthuan1999/pointsplat" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
           </div>
           
           <div class="badges">
@@ -325,6 +347,15 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>3D Gaussian Splatting (3DGS) has recently unlocked real-time, high-fidelity novel view synthesis by representing scenes using explicit 3D primitives. However, traditional methods often require millions of Gaussians to capture complex scenes, leading to significant memory and storage demands. Recent approaches have addressed this issue through pruning and per-scene fine-tuning of Gaussian parameters, thereby reducing the model size while maintaining visual quality. These strategies typically rely on 2D images to compute important scores followed by scene-specific optimization. In this work, we introduce PointSplat, 3D geometry-driven prune-and-refine framework that bridges previously disjoint directions of gaussian pruning and transformer refinement. Our method includes two key components: (1) an efficient geometry-driven strategy that ranks Gaussians based solely on their 3D attributes, removing reliance on 2D images during pruning stage, and (2) a dual-branch encoder that separates, re-weights geometric and appearance to avoid feature imbalance. Extensive experiments on ScanNet++ and Replica across varying sparsity levels demonstrate that PointSplat consistently achieves competitive rendering quality and superior efficiency without additional per-scene optimization.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">tran2025pointsplat</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{PointSplat: Efficient Geometry-Driven Pruning and Transformer Refinement for 3D Gaussian Splatting}}</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh Thuan and Kosecka, Jana}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{CVPRW}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -377,6 +408,7 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
           </div>
           
           <div class="badges">
@@ -387,6 +419,15 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>In 3D scene understanding, segmentation tasks have a significant contribution in preprocessing and simplifying background, especially in real-world situations. Despite this crucial role in diverse practical applications, it causes high costs in labeling vast points, even in hundreds of millions per sample. To address this challenge, we propose an end-to-end transformer network designed for 3D weakly-supervised semantic segmentation. Different from prior methods, our network utilizes central-based attention, which processes purely on 3D points to resolve limited point annotations. Through integrating two embedding processes, the attention mechanism incorporates global features, thereby improving the representations of unlabeled points. In other words, our method establishes bidirectional connections between central points and their respective neighborhoods. To enrich geometric features and point position during training, we also implement position encoding. Point Central Transformer consistently reaches outstanding performance across various labeled point levels without requiring additional supervision. Experimental results on publicly available datasets such as S3DIS, ScanNet-V2, and STPLS3D underscore the superiority of our proposed approach compared to other state-of-the-art studies.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">thuan2024</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh{-}Thuan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Point Central Transformer Network for Weakly-Supervised Point Cloud Semantic Segmentation}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Master's Thesis}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -448,7 +489,9 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://openaccess.thecvf.com/content/WACV2024/html/Tran_PointCT_Point_Central_Transformer_Network_for_Weakly-Supervised_Point_Cloud_Semantic_WACV_2024_paper.html" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a>
+            <a href="https://github.com/anhthuan1999/PointCT" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
           </div>
           
           <div class="badges">
@@ -459,6 +502,17 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>Although point cloud segmentation has a principal role in 3D understanding, annotating fully large-scale scenes for this task can be costly and time-consuming. To resolve this issue, we propose Point Central Transformer (PointCT), a novel end-to-end trainable transformer network for weaklysupervised point cloud semantic segmentation. Divergent from prior approaches, our method addresses limited point annotation challenges exclusively based on 3D points through central-based attention. By employing two embedding processes, our attention mechanism integrates global features across neighborhoods, thereby effectively enhancing unlabeled point representations. Simultaneously, the interconnections between central points and their distinct neighborhoods are bidirectional cohered. Position encoding is further applied to enforce geometric features and improve overall performance. Notably, PointCT achieves outstanding performance under various labeled point settings without additional supervision. Extensive experiments on public datasets S3DIS, ScanNet-V2, and STPLS3D demonstrate the superiority of our proposed approach over other state-of-the-art methods.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">tran2024pointct</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{PointCT}: Point Central Transformer Network for Weakly-Supervised Point Cloud Semantic Segmentation}</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh{-}Thuan and Le, Hoanh{-}Su and Lee, Suk{-}Hwan and Kwon, Ki{-}Ryong}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{WACV}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{3556--3565}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1109/WACV57701.2024.00352}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -524,6 +578,7 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://doi.org/10.1109/ACCESS.2023.3263852" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a>
           </div>
           
@@ -535,6 +590,18 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>Exploiting global factors and embedding them directly into local graphs in point clouds are challenging due to dense points and irregular structure. To accomplish this goal, we propose a novel end-to-end trainable graph attention network that extracts global features in terms of local graphs. Our network presents general local graph, which obtains the most fundamental features based on point order positions in different neighborhoods. Central point attention is introduced to share weights with neighboring points to reinforce central point impacts. As a result, one point in the specific local graph can obtain global features from corresponding ones in other neighborhoods but still focus on its area by encoded central point weight sharing. Experimental results on benchmark point cloud segmentation datasets demonstrate our proposed network’s competitive performance.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">lgpaaccess2023</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh{-}Thuan and Le, Hoanh{-}Su and Lee, Suk{-}Hwan and Kwon, Ki{-}Ryong}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Local Graph Point Attention Network in Point Cloud Segmentation}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{{IEEE} Access}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{11}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{33296--33312}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2023}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1109/ACCESS.2023.3263852}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -597,6 +664,7 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://doi.org/10.1109/ICCE56470.2023.10043500" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a>
           </div>
           
@@ -608,6 +676,19 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>Due to the massive number of points and irregular structure, there is challenging to determine local graph relationships in large-scale point clouds. To address this problem, we propose a novel graph attention network that can embed global factors into neighboring points in specific local graphs. In this network, we introduce general local graph, which integrates all points sharing same order positions with encoded central point weights. In other words, it represents the most fundamental features of total local graphs. Besides, local graphs are regenerated to embed global factors by combining general local graph and central point attention. As a result, one point can obtain additional features from corresponding ones with same order positions in different neighborhoods. Experiment on large-scale point cloud segmentation dataset proves our network’s competitive performance.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">generallocalicce2023</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh{-}Thuan and Le, Hoanh{-}Su and Kwon, Oh{-}Joon and Lee, Suk{-}Hwan and Kwon, Ki{-}Ryong}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{General Local Graph Attention in Large-scale Point Cloud Segmentation}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{{IEEE} International Conference on Consumer Electronics, {ICCE} 2023,
+                    Las Vegas, NV, USA, January 6-8, 2023}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{1--4}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{{IEEE}}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2023}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1109/ICCE56470.2023.10043500}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -653,6 +734,7 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
           </div>
           
           <div class="badges">
@@ -663,6 +745,18 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>Point cloud segmentation has a vital position in multiple scenes understanding tasks on diverse practical applications, such as autonomous driving or robotics. However, labeling these vast points is highly time-consuming. To resolve this issue, we proposed an end-to-end trainable network focusing on limited points. Specifically, local attention is proposed to concentrate on relationships between query points and their neighboring ones to extract valuable features effectively. As a result, our network achieves competitive performance using only 1% number of labeled points and surpasses other studies, including methods with fully supervised settings.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">kmmsspring2023</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh{-}Thuan and Le, Hoanh{-}Su and Park, Sang{-}Kyu and Lee, Suk{-}Hwan and Kwon, Ki{-}Ryong}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Local Attention in Weakly Supervised Point Cloud Processing}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{2023 Korean Multimedia Society Spring Conference Proceedings Volume 26, No. 1}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{28--29}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{{KMMS}}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2023}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -712,6 +806,7 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
           </div>
           
           <div class="badges">
@@ -722,6 +817,18 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>The inner relationships between local graphs in large-scale point clouds is challenging to explore due to its irregular structure. To tackle this issue, we introduce graph transformer network that integrates global features into neighboring points. This network contains general local graph, which is an amalgation between different neighborhoods in the whole point cloud scene. In other words, it represents the most fundamental features in local graphs. Therefore, one point has two features: global factors from corresponding ones in different neighborhoods and its own geometric features.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">kmmsfall2022</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh{-}Thuan and Le, Hoanh{-}Su and Lee, Suk{-}Hwan and Kwon, Ki{-}Ryong}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Local Graph Transformer in Semantic Point Cloud Segmentation}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{2022 Korean Multimedia Society Fall Conference Proceedings, Volume 25, No.2}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{35--36}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{{KMMS}}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2022}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -767,6 +874,7 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11132536" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a>
           </div>
           
@@ -778,6 +886,17 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>Digital Transformation is one of the most crucial conversions in the 21st century. By using incredible technologies such as the Internet of Things, Artificial Intelligence, Cloud Computing, libraries nowadays can analyze and automatically answer student questions continuously. Understanding the opportunity, in this research, we propose a complete management system for smart library applied artificial intelligence (AI). Our contributions focus on the following main points. Firstly, our proposed system is a unified platform in which each AI model can interact and support the others. Secondly, we have a user-friendly dashboard that helps the managers simply operate this system. Finally, the platform is scalable because it can manage several libraries at the same time.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">vid2022</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Van-Nhan and Lee, Eung-Joo and Tran, Anh-Thuan and Kwon, Ki-Ryong}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Video Deepfake Detection using CNN and Vision Transformer}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Korean Society of Electronic Engineers Conference}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{1018--1020}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{{KSEE}}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2022}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -830,6 +949,7 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://www.researchgate.net/publication/351832446_Design_of_an_AI-based_Smart_Classroom_Management_System" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a>
           </div>
           
@@ -841,6 +961,15 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>Smart Classroom is one of the most potential solutions for smart education in the 21st century. By using incredible technologies such as the Internet of Things, Artificial Intelligence, Cloud Computing, classrooms nowadays can analyze and evaluate the learning performance continuously. Understanding this opportunity, we build a complete management system for smart classroom applied computer vision. Using the smart classroom solution, students can request for absence and be accepted or rejected online by their teachers. Besides, the dashboard also shows the summary of the present students and absent ones. Next, the managers or teachers can download the attendance list for further reports, the dashboard can filter by week, months, year, and each student. In addition, face recognition technology can use in security that automatically detects abnormal intrusions and notify the guards on time. Finally, the system can track the student’s emotions and visualize them on the chart in real-time. Based on this information, managers or teachers can evaluate their teaching performance. Our contributions focus on three following main points. Firstly, our proposed system can summarize data from several devices, analyze and visualize them on an interactive dashboard. In addition to the management system, the dashboard also has a user-friendly interface that can help managers and teachers who are unfamiliar with technologies can simply operate them. Finally, the AI Modules in the classroom are also utilized and improved. Specifically, the emotion detection model has an accuracy of 72.3% which is greater than the other applications.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">thuan2021</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Anh{-}Thuan, Tran}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Design of an AI-based Smart Classroom Management System}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Bachelor's Thesis}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2021}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -902,6 +1031,7 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://www.researchgate.net/publication/359450835_A_Proposed_AI-based_Library_Usage_Management_in_Smart_Universities" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a>
           </div>
           
@@ -913,6 +1043,17 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>Digital Transformation is one of the most crucial conversions in the 21st century. By using incredible technologies such as the Internet of Things, Artificial Intelligence, Cloud Computing, libraries nowadays can analyze and automatically answer student questions continuously. Understanding the opportunity, in this research, we propose a complete management system for smart library applied artificial intelligence (AI). Our contributions focus on the following main points. Firstly, our proposed system is a unified platform in which each AI model can interact and support the others. Secondly, we have a user-friendly dashboard that helps the managers simply operate this system. Finally, the platform is scalable because it can manage several libraries at the same time.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">kmis2021</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tran, Anh-Thuan and Truong, Dang-Huy and Le, Hoanh-Su and Thi, Hong-Xiem Tran and Lee, Jong-hwa}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{A proposed method for opinion mining online media of smartphone with Vietnamese text}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{KMIS International Conference}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{83--91}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{{KMIS}}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2021}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -977,6 +1118,7 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://www.researchgate.net/publication/339429216_A_proposed_method_for_opinion_mining_online_media_of_smartphone_with_Vietnamese_text" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a>
           </div>
           
@@ -988,6 +1130,17 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>The rapid growth of the Internet has increased the number of people who accessed on Internet, customers can quickly search for information about products. Besides, businesses can clearly promote their products to users with low cost by many methods, but the most typical one is online newspapers and reviews. This study classify entire news (with user’s comments) in smartphone field. To accomplish that, four machine learning models are considered (LSTM, BiLSTM, SVM, and BERT). One of them is based on BERT that is a modern Deep Learning model for Natural Language Processing tasks created by Google recently that has achieved state-of-art results.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">icsmb2020</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Anh{-}Thuan, Tran and Anh-Nhat, Nguyen and Xuan-Thanh, Bui and Nguyen-Tam-An, Vo and Hoanh-Su, Le}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{A proposed method for opinion mining online media of smartphone with Vietnamese text}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{The 6th international Conference for Small and Medium Business 2020 (ICSMB 2020), Volume 1, No.7}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{362--367}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{{ICSMB}}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2020}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
@@ -1051,7 +1204,9 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://www.researchgate.net/publication/335354382_SmartHome_IoT_Application_Development" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a>
+            <a href="https://github.com/anhthuan1999/Smart-Home-Application" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
           </div>
           
           <div class="badges">
@@ -1062,6 +1217,18 @@
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
             <p>In recent years, Vietnamese living facility has risen along with their spiritual needs. People concern more about their spiritual life, including SmartHome. Using technology, having on-time warnings and saving energy, SmartHome brings convenience and safety to people. However, SmartHomes in Viet Nam are mostly provided by abroad business organizations. This scientific research focuses on building some basic features of SmartHome such as controlling devices or thief warnings with low cost, match with Viet Nam environment and culture.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">mita2019</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Anh{-}Thuan, Tran and Dang{-}Huy, Truong and Hoang{-}Dung, Nguyen and Tam{-}An, Vo Nguyen and Thanh{-}Truc, Le Thi}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{SmartHome IoT Application Development}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{The 15th International Conference on Multimedia Information Technology and Application Volume 1}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{371--374}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{{MITA}}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2019}</span><span class="p">,</span>
+  <span class="na">issue</span> <span class="p">=</span> <span class="s">{ISSN 1975-4736 MITA2019}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
