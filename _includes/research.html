@@ -1,0 +1,94 @@
+{%- assign research = site.data.research -%}
+<!-- _includes/research.html: homepage research taxonomy -->
+<section class="research" data-research>
+  <div class="research-lead">
+    <blockquote class="research-question"><b>Research question:</b> <em>{{ research.question }}</em></blockquote>
+    <p>{{ research.intro }}</p>
+  </div>
+
+  <div class="research-tabs" role="tablist" aria-label="Research areas">
+    {%- for topic in research.topics %}
+    <button class="research-tab" type="button" role="tab" id="tab-{{ topic.id }}" aria-controls="topic-{{ topic.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"{% unless forloop.first %} tabindex="-1"{% endunless %}>{{ topic.name }}</button>
+    {%- endfor %}
+  </div>
+
+  {%- for topic in research.topics %}
+  <div class="research-topic" role="tabpanel" id="topic-{{ topic.id }}" aria-labelledby="tab-{{ topic.id }}"{% unless forloop.first %} hidden{% endunless %}>
+    <h3 class="research-topic-title">{{ topic.title }}</h3>
+    <p class="research-topic-summary">{{ topic.summary }}</p>
+    <button class="research-toggle" type="button" aria-expanded="true" aria-controls="details-{{ topic.id }}">
+      <span data-label>Hide papers</span> <span aria-hidden="true" data-icon>↑</span>
+    </button>
+    <div class="research-details" id="details-{{ topic.id }}">
+      {%- for group in topic.groups %}
+      <div class="research-group">
+        <h4 class="research-group-title">{{ group.name }}</h4>
+        <p class="research-group-blurb">{{ group.blurb }}</p>
+        {%- if group.ongoing %}
+        <p class="research-ongoing">{{ group.ongoing }}</p>
+        {%- else %}
+        <div class="paper-cards">
+          {% bibliography -f {{ site.scholar.bibliography }} -q @*[subtopic={{ group.id }}]* --template paper_card %}
+        </div>
+        {%- endif %}
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+  {%- endfor %}
+</section>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-research]');
+    if (!root) return;
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('.research-tab'));
+
+    function select(tab) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+    }
+
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { select(tab); });
+      tab.addEventListener('keydown', function (e) {
+        var next = null;
+        if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+        if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (next) { e.preventDefault(); select(next); next.focus(); }
+      });
+    });
+
+    root.querySelectorAll('.paper-card-bib-toggle').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') !== 'true';
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        document.getElementById(btn.getAttribute('aria-controls')).hidden = !open;
+      });
+    });
+
+    root.querySelectorAll('.paper-card-bib-copy').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.parentNode.querySelector('code').textContent;
+        navigator.clipboard.writeText(text).then(function () {
+          btn.textContent = 'Copied';
+          setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+        });
+      });
+    });
+
+    root.querySelectorAll('.research-toggle').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') !== 'true';
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        document.getElementById(btn.getAttribute('aria-controls')).hidden = !open;
+        btn.querySelector('[data-label]').textContent = open ? 'Hide papers' : 'Show papers';
+        btn.querySelector('[data-icon]').textContent = open ? '↑' : '↓';
+      });
+    });
+  })();
+</script>

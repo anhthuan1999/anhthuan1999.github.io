@@ -1,0 +1,54 @@
+# Research taxonomy shown on the homepage (_includes/research.html).
+# A paper joins a group by setting `subtopic = {<group id>}` in _bibliography/papers.bib.
+# Card text comes from the bib fields `tldr`, `role` and `tags`.
+# A group with `ongoing:` shows that note instead of papers.
+
+self: { first: Anh, last: Tran }  # bolded in card author lists
+
+question: "How can a neural 3D map know where it is reliable, and act on it?"
+intro: "My PhD work studies online 3D mapping with 3D Gaussian Splatting. I make reliability an explicit, per-Gaussian property of the map, render it alongside color and depth, and use it to decide how the map is estimated, updated, compressed, and observed."
+
+topics:
+  - id: reliable
+    name: Reliable Mapping
+    title: Knowing what to trust
+    summary: "Real observations are noisy, and scenes change while the camera is moving. I leverage uncertainty in each Gaussian, propagate it through the rasterizer, and use it to weight tracking and to separate transient distractors from persistent scene changes."
+    groups:
+      - id: localization
+        name: Uncertainty-aware localization
+        blurb: Per-Gaussian uncertainty for robust tracking, registration, and loop closure.
+      - id: change
+        name: Changing environments
+        blurb: Separating transient distractors from persistent scene changes.
+
+  - id: scalable
+    name: Scalable Mapping
+    title: Beyond per-scene optimization
+    summary: "Per-scene optimization does not scale to long sequences and large environments. I learn Gaussian refinement that transfers across scenes, and move toward feed-forward mapping with geometric foundation models, where predicted uncertainty decides when to trust and where to move next."
+    groups:
+      - id: compact
+        name: Compact Gaussians and feed-forward refinement
+        blurb: Geometry-driven pruning with cross-scene transformer refinement.
+      - id: feedforward
+        name: Reliability-aware feed-forward mapping
+        blurb: Uncertainty-guided fusion of geometric foundation model predictions.
+        ongoing: Ongoing work.
+
+  - id: active
+    name: Active Mapping
+    title: Deciding where to look next
+    summary: "When exploring an unknown scene with a limited view budget, a system should decide where to move next, looking at under-observed regions to maximize coverage and rendering quality."
+    groups:
+      - id: nbv
+        name: Evidence-driven next-best-view selection
+        blurb: Leveraging per-Gaussian evidence from rendering to compute epistemic uncertainty as information gain for choosing next-best views.
+        ongoing: Ongoing work.
+
+  - id: pointcloud
+    name: Point Cloud Understanding
+    title: Weakly-supervised point cloud segmentation
+    summary: "During my Master's, I worked on 3D semantic segmentation with sparse point labels, using attention between central points and their neighborhoods to propagate global context to unlabeled points."
+    groups:
+      - id: wsseg
+        name: Weakly-supervised segmentation
+        blurb: 3D semantic segmentation with sparse point labels.

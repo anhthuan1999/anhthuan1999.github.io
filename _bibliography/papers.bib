@@ -2,10 +2,15 @@
 ---
 
 @inproceedings{tran2027settlesplat,
+  bibtex_show  = {true},
   title={{SettleSplat: Monocular Gaussian Mapping under In-View Scene Changes}},
   author={Tran, Anh Thuan and Song, Xiyun and Zhou, Yubin and Yu, Heather and Kosecka, Jana and Peng, Liang},
   booktitle={WACV},
   year={2027},
+  subtopic     = {change},
+  role         = {First author},
+  tldr         = {Monocular 3DGS mapping under in-view scene changes that prunes transient distractors via per-Gaussian dynamicity and detects persistent changes through uncertainty-weighted geometric contradictions.},
+  tags         = {Monocular mapping, Scene change, Uncertainty},
   selected= true,
   preview      = {settlesplat.jpg},
   arxiv        = {2611.04195},
@@ -13,29 +18,44 @@
 }
 
 @inproceedings{tran2025varsplat,
+  code         = {https://github.com/anhthuan1999/varsplat},
+  bibtex_show  = {true},
   title={{VarSplat: Uncertainty-aware 3D Gaussian Splatting for Robust RGB-D SLAM}},
   author={Tran, Anh Thuan and Kosecka, Jana},
   booktitle={CVPR},
   year={2026},
+  subtopic     = {localization},
+  role         = {First author},
+  tldr         = {Learns per-Gaussian appearance variance and renders per-pixel uncertainty in a single rasterization pass, improving tracking, submap registration, and loop closure in RGB-D SLAM.},
+  tags         = {3DGS SLAM, RGB-D, Uncertainty},
   selected= true,
   preview      = {varsplat.jpg},
+  arxiv        = {2603.09673},
   html         = {https://anhthuan1999.github.io/varsplat/},
   abstract     = {Simultaneous Localization and Mapping (SLAM) with 3D Gaussian Splatting (3DGS) enables fast, differentiable rendering and high-fidelity reconstruction across diverse real-world scenes. However, existing 3DGS-SLAM approaches handle measurement reliability implicitly, making pose estimation and global alignment susceptible to drift in low-texture regions, transparent surfaces, or areas with complex reflectance properties. To this end, we introduce VarSplat, an uncertainty-aware 3DGS-SLAM system that explicitly learns per-splat appearance variance. By using the law of total variance with alpha compositing, we then render differentiable per-pixel uncertainty map via efficient, single-pass rasterization. This map guides tracking, submap registration, and loop detection toward focusing on reliable regions and contributes to more stable optimization. Experimental results on Replica (synthetic) and TUM-RGBD, ScanNet, and ScanNet++ (real-world) show that VarSplat improves robustness and achieves competitive or superior tracking, mapping, and novel view synthesis rendering compared to existing studies for dense RGB-D SLAM.}
 }
 
 @inproceedings{tran2025pointsplat,
+  code         = {https://github.com/anhthuan1999/pointsplat},
+  bibtex_show  = {true},
   title={{PointSplat: Efficient Geometry-Driven Pruning and Transformer Refinement for 3D Gaussian Splatting}},
   author={Tran, Anh Thuan and Kosecka, Jana},
   booktitle={CVPRW},
   year={2026},
+  subtopic     = {compact},
+  role         = {First author},
+  tldr         = {Prunes Gaussians using only their 3D attributes and recovers rendering quality with a cross-scene dual-branch transformer, without per-scene fine-tuning.},
+  tags         = {Pruning, Transformer, Cross-scene},
   selected= true,
   preview      = {pointsplat.jpg},
+  arxiv        = {2604.09903},
   html         = {https://openaccess.thecvf.com/content/CVPR2026W/3DMV/html/Tran_PointSplat_Efficient_Geometry-Driven_Pruning_and_Transformer_Refinement_for_3D_Gaussian_CVPRW_2026_paper.html},
   abstract     = {3D Gaussian Splatting (3DGS) has recently unlocked real-time, high-fidelity novel view synthesis by representing scenes using explicit 3D primitives. However, traditional methods often require millions of Gaussians to capture complex scenes, leading to significant memory and storage demands. Recent approaches have addressed this issue through pruning and per-scene fine-tuning of Gaussian parameters, thereby reducing the model size while maintaining visual quality. These strategies typically rely on 2D images to compute important scores followed by scene-specific optimization. In this work, we introduce PointSplat, 3D geometry-driven prune-and-refine framework that bridges previously disjoint directions of gaussian pruning and transformer refinement. Our method includes two key components: (1) an efficient geometry-driven strategy that ranks Gaussians based solely on their 3D attributes, removing reliance on 2D images during pruning stage, and (2) a dual-branch encoder that separates, re-weights geometric and appearance to avoid feature imbalance. Extensive experiments on ScanNet++ and Replica across varying sparsity levels demonstrate that PointSplat consistently achieves competitive rendering quality and superior efficiency without additional per-scene optimization.},
 }
 
 
 @inproceedings{thuan2024,
+  bibtex_show  = {true},
   abbr={Thesis},
   author       = {Anh{-}Thuan Tran},
   title        = {Point Central Transformer Network for Weakly-Supervised Point Cloud Semantic Segmentation},
@@ -46,6 +66,12 @@
 }
 
 @inproceedings{tran2024pointct,
+  subtopic     = {wsseg},
+  role         = {First author},
+  tldr         = {A point transformer for weakly-supervised semantic segmentation, using central-based attention to propagate global context to unlabeled points.},
+  tags         = {Point cloud, Weak supervision, Transformer},
+  code         = {https://github.com/anhthuan1999/PointCT},
+  bibtex_show  = {true},
   title        = {{PointCT}: Point Central Transformer Network for Weakly-Supervised Point Cloud Semantic Segmentation},
   author       = {Anh{-}Thuan Tran and
                   Hoanh{-}Su Le and
@@ -63,6 +89,7 @@
 }
 
 @article{lgpaaccess2023,
+  bibtex_show  = {true},
   abbr={IEEE Access},
   author       = {Anh{-}Thuan Tran and
                   Hoanh{-}Su Le and
@@ -82,6 +109,7 @@
 }
 
 @inproceedings{generallocalicce2023,
+  bibtex_show  = {true},
   abbr={ICCE},
   author       = {Anh{-}Thuan Tran and
                   Hoanh{-}Su Le and
@@ -103,6 +131,7 @@
 }
 
 @inproceedings{kmmsfall2022,
+  bibtex_show  = {true},
   abbr={KMMS},
   author       = {Anh{-}Thuan Tran and
                   Hoanh{-}Su Le and
@@ -120,6 +149,7 @@
 
 
 @inproceedings{kmmsspring2023,
+  bibtex_show  = {true},
   abbr={KMMS},
   author       = {Anh{-}Thuan Tran and
                   Hoanh{-}Su Le and
@@ -137,6 +167,8 @@
 }
 
 @inproceedings{mita2019,
+  code         = {https://github.com/anhthuan1999/Smart-Home-Application},
+  bibtex_show  = {true},
   abbr={MITA},
   author       = {Tran Anh{-}Thuan and 
                   Truong Dang{-}Huy and 
@@ -156,6 +188,7 @@
 }
 
 @inproceedings{icsmb2020,
+  bibtex_show  = {true},
   abbr={ICSMB},
   author       = {Tran Anh{-}Thuan and 
                   Nguyen Anh-Nhat and 
@@ -173,6 +206,7 @@
   preview      = {icsmb.jpg}
 }
 @inproceedings{thuan2021,
+  bibtex_show  = {true},
   abbr={Thesis},
   author       = {Tran Anh{-}Thuan},
   title        = {Design of an AI-based Smart Classroom Management System},
@@ -183,6 +217,7 @@
   preview      = {thesisunder.jpg}
 }
 @inproceedings{kmis2021,
+  bibtex_show  = {true},
   abbr={KMIS},
   author       = {Anh-Thuan Tran and 
                   Dang-Huy Truong and
@@ -201,6 +236,7 @@
 }
 
 @inproceedings{vid2022,
+  bibtex_show  = {true},
   abbr={KSEE},
   author       = {Van-Nhan Tran and 
                   Eung-Joo Lee and 

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Master graduation and achieving Outstanding International Student Award (Pukyong National University).
+M.Eng. from Pukyong National University, Outstanding International Student Award.

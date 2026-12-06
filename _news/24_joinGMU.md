@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I joined PhD program in Computer Science at Geogre Mason University (GMU) under supervision of Dr. Jana Kosecka
+Started CS PhD at George Mason University with Prof. Jana Kosecka.

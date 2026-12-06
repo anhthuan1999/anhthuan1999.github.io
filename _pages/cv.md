@@ -2,7 +2,7 @@
 layout: cv
 permalink: /cv/
 title: CV
-nav: true
+nav: false
 nav_order: 4
-cv_pdf: ThuanTran_Resume.pdf
+cv_pdf: AnhThuanTran_resume.pdf
 ---

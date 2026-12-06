@@ -5,6 +5,4 @@ inline: true
 related_posts: false
 ---
 
-<b>VarSplat</b> has been accepted at IEEE/CVF CVPR 2026 and
-
-<b>PointSplat</b> has been accepted at IEEE/CVF CVPRW 2026.
+<b>VarSplat</b> accepted at CVPR 2026 [<a href="https://arxiv.org/abs/2603.09673">arXiv</a>] and <b>PointSplat</b> at CVPRW 2026 [<a href="https://arxiv.org/abs/2604.09903">arXiv</a>].

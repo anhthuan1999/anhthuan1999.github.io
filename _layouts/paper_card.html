@@ -1,0 +1,51 @@
+---
+---
+<!-- _layouts/paper_card.html: jekyll-scholar template for the homepage research cards -->
+{%- assign link_url = entry.html | default: entry.pdf -%}
+{%- if link_url == nil and entry.arxiv -%}{%- assign link_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' -%}{%- endif -%}
+<article class="paper-card" id="card-{{ entry.key }}">
+  {%- if entry.preview %}
+  <a class="paper-card-media" href="{{ link_url }}" aria-label="{{ entry.title | strip_html | escape }}">
+    <img src="{{ entry.preview | prepend: '/assets/img/publication_preview/' | relative_url }}" alt="" loading="lazy" decoding="async">
+  </a>
+  {%- endif %}
+  <div class="paper-card-body">
+    <div class="paper-card-badges">
+      <span class="paper-card-venue">{{ entry.abbr | default: entry.booktitle | default: entry.journal }} {{ entry.year }}</span>
+      {%- if entry.role %}
+      <span class="paper-card-role"><i class="fas fa-star" aria-hidden="true"></i> {{ entry.role }}</span>
+      {%- endif %}
+    </div>
+    <h4 class="paper-card-title">{% if link_url %}<a href="{{ link_url }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif %}</h4>
+    <p class="paper-card-authors">
+      {%- for author in entry.author_array -%}
+        {%- assign is_self = false -%}
+        {%- if author.last == site.data.research.self.last and author.first contains site.data.research.self.first -%}{%- assign is_self = true -%}{%- endif -%}
+        {%- if is_self %}<b>{{ author.first }} {{ author.last }}</b>{% else %}{{ author.first }} {{ author.last }}{% endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor -%}
+    </p>
+    {%- if entry.tldr %}
+    <p class="paper-card-tldr">{{ entry.tldr }}</p>
+    {%- endif %}
+    <div class="paper-card-foot">
+      <div class="paper-card-links">
+        {%- if entry.html %}{% if entry.html contains 'github.io' %}<a href="{{ entry.html }}"><i class="fas fa-globe" aria-hidden="true"></i> Project</a>{% else %}<a href="{{ entry.html }}"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>{% endif %}{% endif -%}
+        {%- if entry.arxiv %}<a href="https://arxiv.org/abs/{{ entry.arxiv }}"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a>{% endif -%}
+        {%- if entry.pdf %}<a href="{% if entry.pdf contains '://' %}{{ entry.pdf }}{% else %}{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}{% endif %}"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>{% endif -%}
+        {%- if entry.code %}<a href="{{ entry.code }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>{% endif -%}
+        <button class="paper-card-bib-toggle" type="button" aria-expanded="false" aria-controls="bib-{{ entry.key }}"><i class="fas fa-quote-right" aria-hidden="true"></i> BibTeX</button>
+      </div>
+      {%- if entry.tags %}
+      <ul class="paper-card-tags" aria-label="Keywords">
+        {%- assign tags = entry.tags | split: ',' -%}
+        {%- for tag in tags %}<li>{{ tag | strip }}</li>{% endfor -%}
+      </ul>
+      {%- endif %}
+    </div>
+    <div class="paper-card-bib" id="bib-{{ entry.key }}" hidden>
+      <button class="paper-card-bib-copy" type="button">Copy</button>
+      <pre><code>{{ entry.bibtex | hideCustomBibtex | escape }}</code></pre>
+    </div>
+  </div>
+</article>

@@ -1,7 +1,8 @@
           <div class="news">
             {% if site.news != blank -%}
             {%- assign news_size = site.news | size -%}
-            <div class="table-responsive" {% if include.limit and site.announcements.scrollable and news_size > 3 %}style="max-height: 15rem; overflow-y: auto;"{% endif %}>
+            {%- assign news_shown = 5 -%}
+            <div class="table-responsive">
               <table class="table table-sm table-borderless">
               {%- assign news = site.news | reverse -%}
               {% if include.limit and site.announcements.limit %}
@@ -10,8 +11,8 @@
               {% assign news_limit = news_size %}
               {% endif %}
               {% for item in news limit: news_limit %}
-                <tr>
-                  <th scope="row">{{ item.date | date: "%b %-d, %Y" }}</th>
+                <tr{% if include.limit and forloop.index > news_shown %} class="news-extra" hidden{% endif %}>
+                  <th scope="row">{{ item.date | date: "%m.%d.%Y" }}</th>
                   <td>
                     {% if item.inline -%}
                       {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
@@ -23,6 +24,24 @@
               {%- endfor %}
               </table>
             </div>
+            {%- if include.limit and news_limit > news_shown %}
+            <button class="text-toggle" type="button" aria-expanded="false" data-news-toggle>
+              <span data-label>Show more</span> <span aria-hidden="true" data-icon>↓</span>
+            </button>
+            <script>
+              (function () {
+                var btn = document.querySelector('[data-news-toggle]');
+                if (!btn) return;
+                btn.addEventListener('click', function () {
+                  var open = btn.getAttribute('aria-expanded') !== 'true';
+                  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                  btn.closest('.news').querySelectorAll('.news-extra').forEach(function (row) { row.hidden = !open; });
+                  btn.querySelector('[data-label]').textContent = open ? 'Show less' : 'Show more';
+                  btn.querySelector('[data-icon]').textContent = open ? '↑' : '↓';
+                });
+              })();
+            </script>
+            {%- endif %}
           {%- else -%}
             <p>No news so far...</p>
           {%- endif %}
