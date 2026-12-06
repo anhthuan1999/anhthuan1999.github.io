@@ -6,7 +6,7 @@ subtitle: <br> PhD Student at <a href='https://cs.gmu.edu/'>Deparment of Compute
 
 profile:
   align: right
-  image: thuan_pic.jpg
+  image: thuan_pic_square.jpg
   image_circular: false # crops the image to make it circular
 
 news: true  # includes a list of news items
